@@ -1,0 +1,116 @@
+/* Structure générale */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #0077cc;
+    padding: 15px;
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+header form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header select {
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+header a {
+    background-color: white;
+    color: #0077cc;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+header a:hover {
+    background-color: #005fa3;
+    color: white;
+}
+
+/* Main */
+main {
+    padding: 20px;
+}
+
+/* Task cards */
+.task {
+    background-color: white;
+    border-radius: 6px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.task h3 {
+    margin-top: 0;
+    color: #0077cc;
+}
+
+.task p {
+    margin: 5px 0;
+    line-height: 1.4;
+}
+
+.task a {
+    display: inline-block;
+    margin-top: 8px;
+    background-color: #0077cc;
+    color: white;
+    padding: 6px 10px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.task a:hover {
+    background-color: #005fa3;
+}
+
+/* Priorité */
+.priority-haute {
+    color: red;
+    font-weight: bold;
+}
+
+.priority-moyenne {
+    color: orange;
+    font-weight: bold;
+}
+
+.priority-basse {
+    color: green;
+    font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
